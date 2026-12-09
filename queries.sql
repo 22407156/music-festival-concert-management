@@ -11,7 +11,6 @@ SELECT UPPER(name) AS Artist_Name,
        CONCAT(name, ' - ', genre) AS Artist_Info
 FROM Artist;
 
-
 SELECT name,
        YEAR(starts_at) AS Event_Year,
        MONTH(starts_at) AS Event_Month
