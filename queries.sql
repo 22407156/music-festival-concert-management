@@ -7,7 +7,6 @@ SELECT name, list_price, quantity_limit
 FROM Ticket_Type
 ORDER BY list_price DESC;
 
-
 SELECT UPPER(name) AS Artist_Name,
        CONCAT(name, ' - ', genre) AS Artist_Info
 FROM Artist;
