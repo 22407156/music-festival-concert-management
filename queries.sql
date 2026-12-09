@@ -3,7 +3,6 @@ SELECT name, event_type, starts_at
 FROM Event
 WHERE event_type = 'Concert';
 
-
 SELECT name, list_price, quantity_limit
 FROM Ticket_Type
 ORDER BY list_price DESC;
