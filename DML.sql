@@ -48,17 +48,23 @@ SELECT * FROM Stage;
 SELECT * FROM Event;
 SELECT * FROM Artist;
 SELECT * FROM Ticket;
+SELECT * FROM Performance;
+SELECT * FROM Performance_Artist;
+SELECT * FROM Ticket_Type;
+SELECT * FROM Customer;
 
 -- UPDATE
 
 UPDATE Ticket
+SELECT * FROM Ticket;
 SET status = 'Cancelled'
-WHERE ticket_id = 3;
+WHERE ticket_id = 2;
 
 -- DELETE
 
 DELETE FROM Ticket
-WHERE ticket_id = 3;
+SELECT * FROM Ticket;
+WHERE ticket_id = 2;
   
    
 
