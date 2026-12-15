@@ -122,4 +122,8 @@ WHERE list_price > (
     FROM Ticket_Type
 );
 
+SELECT status, SUM(price_paid) AS Total_Amount
+FROM Ticket
+GROUP BY status
+HAVING SUM(price_paid) > 50;
 
