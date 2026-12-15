@@ -101,6 +101,17 @@ WHERE customer_id IN (
     SELECT customer_id
     FROM Ticket
     WHERE status = 'Paid'
-);
+);   
+
+
+SELECT Event.name, Venue.name AS Venue_Name, Venue.city
+FROM Event
+JOIN Venue ON Event.venue_id = Venue.venue_id;
+
+
+SELECT Artist.name, Artist.genre, Performance.starts_at
+FROM Artist
+JOIN Performance_Artist ON Artist.artist_id = Performance_Artist.artist_id
+JOIN Performance ON Performance_Artist.performance_id = Performance.performance_id;
 
 
