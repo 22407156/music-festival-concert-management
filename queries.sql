@@ -115,3 +115,11 @@ JOIN Performance_Artist ON Artist.artist_id = Performance_Artist.artist_id
 JOIN Performance ON Performance_Artist.performance_id = Performance.performance_id;
 
 
+SELECT name, list_price
+FROM Ticket_Type
+WHERE list_price > (
+    SELECT AVG(list_price)
+    FROM Ticket_Type
+);
+
+
