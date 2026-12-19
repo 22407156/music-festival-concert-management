@@ -58,12 +58,14 @@ SELECT * FROM Customer;
 UPDATE Ticket
 SET status = 'Cancelled'
 WHERE ticket_id = 2;
+
 SELECT * FROM Ticket;
 
 -- DELETE
 
 DELETE FROM Ticket
 WHERE ticket_id = 2;
+
 SELECT * FROM Ticket;  
    
 
